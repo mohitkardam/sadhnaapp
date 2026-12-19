@@ -1,0 +1,21 @@
+{
+  "name": "SadhnaApp",
+  "short_name": "Sadhna",
+  "description": "Daily Sadhana tracker for devotees",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f0a1e",
+  "theme_color": "#ff6b0a",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
