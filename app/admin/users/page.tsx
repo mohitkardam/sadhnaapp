@@ -28,6 +28,7 @@ const adminTabs = [
   { href: "/admin/users", label: "Users", icon: "👥" },
   { href: "/admin/monitor", label: "Live Monitor", icon: "👁️" },
   { href: "/admin/options", label: "Dropdowns", icon: "⚙️" },
+  { href: "/admin/telegram", label: "Telegram", icon: "📱" },
 ];
 
 export default function AdminUsersPage() {

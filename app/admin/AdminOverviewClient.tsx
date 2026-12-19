@@ -22,6 +22,7 @@ export default function AdminOverviewClient({ stats, session }: { stats: Stats; 
     { href: "/admin/users", label: "Users", icon: "👥" },
     { href: "/admin/monitor", label: "Live Monitor", icon: "👁️" },
     { href: "/admin/options", label: "Dropdowns", icon: "⚙️" },
+    { href: "/admin/telegram", label: "Telegram", icon: "📱" },
   ];
 
   return (
@@ -135,6 +136,19 @@ export default function AdminOverviewClient({ stats, session }: { stats: Stats; 
             </h3>
             <p className="text-sm mt-1" style={{ color: "var(--text-secondary)" }}>
               Add or edit Sadhana activity categories and options
+            </p>
+          </Link>
+
+          <Link
+            href="/admin/telegram"
+            className="glass-card p-6 hover:bg-white/8 transition-all group border-blue-500/10 hover:border-blue-500/25"
+          >
+            <div className="text-3xl mb-3">📱</div>
+            <h3 className="font-semibold text-white group-hover:text-blue-400 transition-colors">
+              Telegram
+            </h3>
+            <p className="text-sm mt-1" style={{ color: "var(--text-secondary)" }}>
+              Configure bot, test messages, send reminders & reports instantly
             </p>
           </Link>
         </div>
